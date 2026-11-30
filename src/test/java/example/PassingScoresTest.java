@@ -15,6 +15,21 @@ class PassingScoresTest {
     }
 
     @Test
+    void countsOnlyTheFirstPassingScore() {
+        assertEquals(1, new PassingScores().countPassingScores(50, 49));
+    }
+
+    @Test
+    void countsOnlyTheSecondPassingScore() {
+        assertEquals(1, new PassingScores().countPassingScores(49, 50));
+    }
+
+    @Test
+    void countsZeroWhenBothScoresFail() {
+        assertEquals(0, new PassingScores().countPassingScores(49, 40));
+    }
+
+    @Test
     void mainPrintsThePassingCountForTheSample() {
         ByteArrayOutputStream output = new ByteArrayOutputStream();
         PrintStream originalOutput = System.out;

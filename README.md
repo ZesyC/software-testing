@@ -25,3 +25,16 @@ mvn clean verify
 Mở báo cáo tại `target/site/jacoco/index.html`. Ca `(50, 75)` thực thi
 câu lệnh tăng bộ đếm trong `if`. Ca kiểm thử `main` xác nhận chương trình
 in ra `2`. Kết hợp hai ca này bao phủ mọi câu lệnh của `PassingScores`.
+
+## Bao phủ đường đi
+
+Vòng lặp luôn xử lý đúng hai điểm rồi kết thúc. Ở mỗi lượt, điều kiện
+`score >= 50` có thể đúng hoặc sai với từng điểm, nên có đúng bốn chuỗi
+kết quả khả thi. Mỗi dòng dưới đây tương ứng với một ca JUnit.
+
+| Điểm thứ nhất | Điểm thứ hai | Kết quả `if` theo thứ tự | Số điểm đạt mong đợi |
+| --- | --- | --- | --- |
+| `50` | `75` | Đúng → Đúng | `2` |
+| `50` | `49` | Đúng → Sai | `1` |
+| `49` | `50` | Sai → Đúng | `1` |
+| `49` | `40` | Sai → Sai | `0` |

@@ -1,4 +1,4 @@
-# Bài tập kiểm thử phần mềm
+# Lab 1: Kiểm thử phần mềm
 
 `PassingScores` đếm số điểm đạt trong hai điểm nguyên. Phương thức
 `countPassingScores` dùng vòng lặp `for` để duyệt hai điểm và dùng `if` để
@@ -6,7 +6,7 @@ tăng bộ đếm khi điểm từ 50 trở lên.
 
 ## Chạy chương trình
 
-Dùng JDK 17 trở lên, chạy từ thư mục gốc của kho.
+Dùng JDK 17 trở lên. Chạy các lệnh bên dưới từ thư mục `Lab1/`.
 
 ```sh
 java src/main/java/example/PassingScores.java
@@ -16,7 +16,7 @@ Chương trình dùng hai điểm mẫu `50` và `75` nên in ra `2`.
 
 ## Chạy kiểm thử JUnit 5
 
-Dùng Maven 3.9, chạy lệnh sau từ thư mục gốc của kho.
+Dùng Maven 3.9.
 
 ```sh
 mvn clean verify
